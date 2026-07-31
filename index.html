@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:5000 http://127.0.0.1:5000 https:; frame-ancestors 'none'; object-src 'none'; base-uri 'self';">
+<title>IVD — Desktop Video Downloader for Windows</title>
+<meta name="description" content="IVD is a high-performance desktop app for Windows that downloads video and audio from any social platform, up to native 8K quality.">
+<link rel="icon" type="image/png" href="assets/images/Logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/images/Logo.png" alt="IVD logo">
+      <span>IVD</span>
+    </a>
+    <nav class="nav-links" data-nav-links>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-switch" data-theme-toggle aria-label="Toggle dark mode">
+        <span class="switch-knob">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path></svg>
+        </span>
+      </button>
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- =====================================================================
+     SECTION 1 — HERO + SOFTWARE PREVIEW SLIDER
+====================================================================== -->
+<section class="hero decor-bg">
+  <div class="container hero-grid">
+    <div class="hero-copy fade-in">
+      <span class="section-heading eyebrow" style="margin-bottom:20px;">Desktop app for Windows</span>
+      <h1>Download any video, in the quality it deserves.</h1>
+      <p class="lead">IVD saves video and audio from YouTube, Instagram, TikTok, Facebook, and hundreds of other platforms — up to native 8K, or audio-only when that's all you need.</p>
+      <div class="hero-cta-row">
+        <a href="#download-section" class="btn btn-primary" data-goto-download id="hero-download-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v14"></path><path d="M6 12l6 6l6-6"></path><path d="M5 21h14"></path></svg>
+          Download Now
+        </a>
+        <span class="note">Free &amp; Premium available · Windows 10 &amp; 11</span>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-in">
+      <div class="slider">
+        <button class="slider-nav slider-prev" data-slider-prev aria-label="Previous preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg>
+        </button>
+        <button class="slider-nav slider-next" data-slider-next aria-label="Next preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg>
+        </button>
+
+        <div class="slider-track" data-slider-track>
+          <div class="slide">
+            <div class="slide-window">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="slide-title">Download Manager</div>
+              <div class="slide-desc">weekend-hike-highlights.mp4</div>
+              <div class="slide-bar"><div style="width:68%"></div></div>
+              <div class="chip-row">
+                <span class="chip on">8K</span><span class="chip">4K</span><span class="chip">1080p</span><span class="chip">Audio</span>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-window">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="slide-title">Format Selector</div>
+              <div class="slide-desc">Pick exactly the resolution and codec you need before saving.</div>
+              <div class="slide-bar"><div style="width:100%"></div></div>
+              <div class="chip-row">
+                <span class="chip">MP4</span><span class="chip on">MKV</span><span class="chip">MP3</span><span class="chip">M4A</span>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-window">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="slide-title">Batch Queue</div>
+              <div class="slide-desc">Paste multiple links at once — IVD works through them in the background.</div>
+              <div class="slide-bar"><div style="width:40%"></div></div>
+              <div class="chip-row">
+                <span class="chip on">3 queued</span><span class="chip">1 active</span><span class="chip">2 done</span>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-window">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="slide-title">Download History</div>
+              <div class="slide-desc">Every clip you've saved, searchable and re-downloadable anytime.</div>
+              <div class="slide-bar"><div style="width:85%"></div></div>
+              <div class="chip-row">
+                <span class="chip on">128 saved</span><span class="chip">4.2 GB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-dots" data-slider-dots></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 2 — SOCIAL PROOF / STATISTICS
+====================================================================== -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div><div class="stat-num">2M+</div><div class="stat-label">Total downloads</div></div>
+    <div><div class="stat-num">480K+</div><div class="stat-label">Active users</div></div>
+    <div><div class="stat-num">98%</div><div class="stat-label">Satisfied customers</div></div>
+    <div><div class="stat-num">4.8★</div><div class="stat-label">Average rating</div></div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 3 — CORE DOWNLOAD MATRIX (WINDOWS-ONLY)
+====================================================================== -->
+<section id="download-section" class="section-pad">
+  <div class="container">
+    <div class="section-heading" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow">Get IVD for Windows</span>
+      <h2>Pick your version</h2>
+      <p style="margin:0 auto;">Choose the version of IVD that best fits your workflow. Every install is digitally signed and virus-checked.</p>
+    </div>
+
+    <div class="os-grid">
+      <!-- IVD Free Card -->
+      <div class="os-card" data-os-card="windows-free">
+        <div class="os-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L10.5 4.5V11.4H3V5.5Z"></path><path d="M11.4 4.4L21 3V11.3H11.4V4.4Z"></path><path d="M3 12.4H10.5V19.4L3 18.4V12.4Z"></path><path d="M11.4 12.4H21V20.9L11.4 19.5V12.4Z"></path></svg>
+        </div>
+        <h3>IVD</h3>
+        <p class="os-sub">Free Version — Windows 10 &amp; 11 (64-bit)</p>
+        <div class="os-card-btns">
+          <a href="#" class="btn btn-primary btn-block" data-download-free>Download</a>
+          <a href="#features" class="btn btn-outline btn-block">Learn More</a>
+        </div>
+        <div class="os-filesize">v1.4.2 · Free Installer</div>
+      </div>
+
+      <!-- IVD Plus Card (Premium) -->
+      <div class="os-card featured" data-os-card="windows-plus">
+        <div class="card-badge">Most Popular</div>
+        <div class="os-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L10.5 4.5V11.4H3V5.5Z"></path><path d="M11.4 4.4L21 3V11.3H11.4V4.4Z"></path><path d="M3 12.4H10.5V19.4L3 18.4V12.4Z"></path><path d="M11.4 12.4H21V20.9L11.4 19.5V12.4Z"></path></svg>
+        </div>
+        <h3>IVD Plus</h3>
+        <p class="os-sub">Premium Version — Windows 10 &amp; 11 (64-bit)</p>
+        <div class="os-card-btns">
+          <a href="#" class="btn btn-primary btn-block" data-download-plus>Download Premium</a>
+          <a href="#features" class="btn btn-outline btn-block">Learn More</a>
+        </div>
+        <div class="os-filesize">v1.4.2 · Premium Installer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CORE FEATURES GRID (RESTORED TO ORIGINAL DESIGN)
+====================================================================== -->
+<section id="features" class="section-pad decor-bg">
+  <div class="container">
+    <div class="section-heading" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow">Why IVD</span>
+      <h2>Built for quality, not compromises</h2>
+      <p style="margin:0 auto;">Four capabilities that set IVD apart from browser extensions and sketchy download sites.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-in">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M8 9l4 3l-4 3z"></path></svg></div>
+        <h3>8K Video Quality</h3>
+        <p>Save the original resolution, up to full native 8K, with no extra re-compression.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l10-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="16" cy="16" r="3"></circle></svg></div>
+        <h3>Isolated Audio Extraction</h3>
+        <p>Pull just the audio track as a clean MP3 or M4A, with the video stream fully separated.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M8 6v12M16 6v12"></path></svg></div>
+        <h3>Video Clip Trimming</h3>
+        <p>Cut the exact segment you want before saving — no separate editor required.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="14" y2="17"></line></svg></div>
+        <h3>Advanced Batch Downloading</h3>
+        <p>Queue dozens of links at once and let IVD work through them in the background.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FAQ ACCORDION (RESTORED TO ORIGINAL DESIGN)
+====================================================================== -->
+<section id="faq" class="section-pad" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-heading" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+      <p style="margin:0 auto;">Mostly about batch processing and formats — the two things people ask us most.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" data-faq-item>
+        <button class="faq-question">
+          How many links can I queue in a batch download?
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6l6-6"></path></svg>
+        </button>
+        <div class="faq-answer"><p>Free accounts can queue up to 5 links per day. Pro and Lifetime plans remove that limit entirely, so you can paste as many links as you like and let IVD work through the queue in the background.</p></div>
+      </div>
+      <div class="faq-item" data-faq-item>
+        <button class="faq-question">
+          Which video and audio formats are supported?
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6l6-6"></path></svg>
+        </button>
+        <div class="faq-answer"><p>Video saves as MP4 or MKV at up to 8K, and audio-only extraction outputs clean MP3 or M4A files. You can pick the format per download from the format selector before saving.</p></div>
+      </div>
+      <div class="faq-item" data-faq-item>
+        <button class="faq-question">
+          Does batch downloading slow down my computer?
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6l6-6"></path></svg>
+        </button>
+        <div class="faq-answer"><p>No — batch downloads run in the background with a configurable number of simultaneous downloads, so you can keep the limit low on modest hardware or raise it on faster machines.</p></div>
+      </div>
+      <div class="faq-item" data-faq-item>
+        <button class="faq-question">
+          Can I convert a batch of videos to audio-only at once?
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6l6-6"></path></svg>
+        </button>
+        <div class="faq-answer"><p>Yes. Set the format selector to "Audio only" before starting a batch, and every link in that queue will be extracted as audio instead of video.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 4 — SYSTEM REQUIREMENTS (WINDOWS-ONLY)
+====================================================================== -->
+<section class="section-pad decor-bg">
+  <div class="container">
+    <div class="section-heading" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow">Before you install</span>
+      <h2>System requirements</h2>
+      <p style="margin:0 auto;">IVD is lightweight and optimized specifically for Windows.</p>
+    </div>
+    <div class="req-grid">
+      <div class="req-card">
+        <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M3 5.5L10.5 4.5V11.4H3V5.5Z"></path><path d="M11.4 4.4L21 3V11.3H11.4V4.4Z"></path><path d="M3 12.4H10.5V19.4L3 18.4V12.4Z"></path><path d="M11.4 12.4H21V20.9L11.4 19.5V12.4Z"></path></svg> Windows Specifications</h3>
+        <ul>
+          <li><span>OS version</span><b>Windows 10 / 11 (64-bit)</b></li>
+          <li><span>Processor</span><b>Dual-core 2.0 GHz+ (Intel / AMD)</b></li>
+          <li><span>Memory</span><b>4 GB RAM minimum</b></li>
+          <li><span>Storage</span><b>250 MB free disk space</b></li>
+          <li><span>Network</span><b>Broadband Internet Connection</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 5 — ROADMAP: ANDROID APP COMING SOON (ANDROID EXCLUSIVE)
+====================================================================== -->
+<section class="section-pad">
+  <div class="container">
+    <div class="roadmap fade-in">
+      <div class="roadmap-text-col">
+        <div class="android-pill-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997 0-.551.4482-.9993.9993-.9993.5519 0 .9997.4483.9997.9993 0 .5511-.4478.9997-.9997.9997zm-11.046 0c-.5511 0-.9993-.4486-.9993-.9997 0-.551.4482-.9993.9993-.9993.5519 0 .9997.4483.9997.9993 0 .5511-.4478.9997-.9997.9997zm11.3948-6.1965l1.9202-3.3259c.1215-.2106.0494-.4795-.1612-.601-.2106-.1214-.4795-.0493-.6009.1613l-1.9472 3.3727c-1.5794-.7206-3.3551-1.121-5.2327-1.121-1.8776 0-3.6533.4004-5.2327 1.121l-1.9472-3.3727c-.1214-.2106-.3903-.2827-.6009-.1613-.2106.1215-.2827.3904-.1612.601l1.9202 3.3259c-3.1539 1.7169-5.2891 4.9084-5.5262 8.6293h22.6958c-.2371-3.7209-2.3723-6.9124-5.5262-8.6293z"/></svg>
+          <span>Android Exclusive</span>
+          <span class="dot-separator">•</span>
+          <span>Coming Soon</span>
+        </div>
+        <h2>The IVD Android app is on its way.</h2>
+        <p>We are developing a native Android app powered by the same high-performance download engine. Direct APK downloads will be provided exclusively right here on our official website.</p>
+        
+        <div class="android-download-info">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <span>Direct APK download link will be provided exclusively on this website.</span>
+        </div>
+      </div>
+      
+      <div class="roadmap-visual">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
+          <path d="M10 4h4" stroke-width="1.6"></path>
+          <circle cx="12" cy="18" r="1" fill="#fff"></circle>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FOOTER
+====================================================================== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><img src="assets/images/Logo.png" alt="IVD logo"><span>IVD</span></div>
+      <p>IVD — a desktop app for downloading video and audio from your favorite platforms, up to 8K.</p>
+      <div class="social-row">
+        <a href="#" class="social-icon" aria-label="X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.6L4.5 22H1.4l8.1-9.2L1 2h7.1l4.9 6z" fill="currentColor"></path></svg></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a>
+        <a href="#" class="social-icon" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></a>
+        <a href="#" class="social-icon" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.5 2h3.2c.3 2 1.7 3.5 3.8 3.7v3.2c-1.4 0-2.7-.4-3.8-1.2v6.9c0 3.4-2.7 6-6 6s-6-2.6-6-6s2.7-6 6-6c.3 0 .6 0 .9.1v3.3a2.7 2.7 0 1 0 1.9 2.6V2z" fill="currentColor"></path></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <span class="col-title">Product</span>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-col">
+      <span class="col-title">Legal</span>
+      <a href="about.html#terms">Terms and Conditions</a>
+      <a href="about.html#privacy">Privacy Policy</a>
+    </div>
+    <div class="footer-col">
+      <span class="col-title">Get the App</span>
+      <a href="#" class="btn btn-primary btn-sm" data-goto-download>Download Now</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>&copy; 2026 IVD. All rights reserved.</span></div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

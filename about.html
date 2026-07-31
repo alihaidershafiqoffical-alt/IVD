@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:5000 http://127.0.0.1:5000 https:; frame-ancestors 'none'; object-src 'none'; base-uri 'self';">
+<title>About — IVD</title>
+<meta name="description" content="Learn about IVD, meet the team, and read our Terms and Privacy Policy.">
+<link rel="icon" type="image/png" href="assets/images/Logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/images/Logo.png" alt="IVD logo">
+      <span>IVD</span>
+    </a>
+    <nav class="nav-links" data-nav-links>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-switch" data-theme-toggle aria-label="Toggle dark mode">
+        <span class="switch-knob">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </span>
+      </button>
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================ SECTION 1 — OUR STORY & VISION (PREMIUM BENTO GRID) ============================ -->
+<section class="section-pad decor-bg">
+  <div class="container">
+    
+    <!-- Section Header -->
+    <div class="section-heading" style="margin-left:auto; margin-right:auto; text-align:center;">
+      <span class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:4px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        Our Journey &amp; Mission
+      </span>
+      <h2>Engineering the future of video downloading</h2>
+      <p style="margin:0 auto;">From a simple side project to a high-performance Windows &amp; Android media ecosystem.</p>
+    </div>
+
+    <!-- Bento Grid Container -->
+    <div class="bento-grid fade-in">
+      
+      <!-- Bento Card 1 (Large Main Story Card) -->
+      <div class="bento-card bento-hero-card">
+        <div class="bento-badge">Our Story</div>
+        <h3>Built by engineers tired of clunky web tools</h3>
+        <p>IVD started with a clear purpose: saving videos from browser tabs shouldn't require ad-heavy websites, slow server queues, or quality throttling just to get 1080p. We engineered a native desktop downloader built for speed, privacy, and zero compromise.</p>
+        
+        <div class="bento-hero-media">
+          <img src="https://images.unsplash.com/photo-1528109966604-5a6a4a964e8d?w=800&q=80&auto=format&fit=crop" alt="Developer working on IVD engine">
+          <div class="bento-media-overlay">
+            <span class="pulse-dot"></span>
+            <span>Native High-Speed Media Core Engine</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bento Card 2 (Stat Card - Performance) -->
+      <div class="bento-card bento-stat-card">
+        <div class="bento-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+        </div>
+        <div class="bento-stat-val">8K Ultra HD</div>
+        <p class="bento-stat-desc">Native resolution saving with zero compression loss</p>
+      </div>
+
+      <!-- Bento Card 3 (Stat Card - Speed) -->
+      <div class="bento-card bento-stat-card">
+        <div class="bento-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 16 14"></polyline></svg>
+        </div>
+        <div class="bento-stat-val">10x Speed</div>
+        <p class="bento-stat-desc">Multi-threaded chunked download pipeline</p>
+      </div>
+
+      <!-- Bento Card 4 (Vision Card - Android App Development) -->
+      <div class="bento-card bento-vision-card">
+        <div class="bento-badge android-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997 0-.551.4482-.9993.9993-.9993.5519 0 .9997.4483.9997.9993 0 .5511-.4478.9997-.9997.9997zm-11.046 0c-.5511 0-.9993-.4486-.9993-.9997 0-.551.4482-.9993.9993-.9993.5519 0 .9997.4483.9997.9993 0 .5511-.4478.9997-.9997.9997zm11.3948-6.1965l1.9202-3.3259c.1215-.2106.0494-.4795-.1612-.601-.2106-.1214-.4795-.0493-.6009.1613l-1.9472 3.3727c-1.5794-.7206-3.3551-1.121-5.2327-1.121-1.8776 0-3.6533.4004-5.2327 1.121l-1.9472-3.3727c-.1214-.2106-.3903-.2827-.6009-.1613-.2106.1215-.2827.3904-.1612.601l1.9202 3.3259c-3.1539 1.7169-5.2891 4.9084-5.5262 8.6293h22.6958c-.2371-3.7209-2.3723-6.9124-5.5262-8.6293z"/></svg>
+          Our Vision • Android Exclusive
+        </div>
+        <h3>One download engine across desktop &amp; mobile</h3>
+        <p>Our vision is to deliver a seamless, ad-free downloader on every device. We are actively expanding to Android — the direct APK download link will be provided exclusively right here on our official website.</p>
+        
+        <div class="bento-vision-features">
+          <div class="vision-feat-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <span>Direct Website APK Downloads</span>
+          </div>
+          <div class="vision-feat-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <span>Background Batch Downloading</span>
+          </div>
+          <div class="vision-feat-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <span>Zero Third-Party Ads or Popups</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SECTION 2 — TEAM ============================ -->
+<section class="section-pad" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-heading" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:4px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        The people behind IVD
+      </span>
+      <h2>Meet the team</h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card fade-in">
+        <img class="team-card-img" src="assets/images/team-ali-haider.png" alt="Ali Haider, Co-Founder">
+        <div class="team-card-body">
+          <h4>Ali Haider</h4>
+          <p class="role">Co-Founder</p>
+        </div>
+      </div>
+      <div class="team-card fade-in">
+        <img class="team-card-img" src="assets/images/team-zawar.png" alt="Mr. Zawar, Founder and CEO">
+        <div class="team-card-body">
+          <h4>Mr. Zawar</h4>
+          <p class="role">Founder &amp; CEO</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SECTION 3 — TERMS & CONDITIONS ============================ -->
+<section id="terms" class="section-pad">
+  <div class="container">
+    <div class="legal-section-inner">
+      <!-- Left side decoration -->
+      <div class="legal-decor-left">
+        <div class="decor-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+        </div>
+        <div class="decor-line"></div>
+      </div>
+
+      <!-- Main Legal Content -->
+      <div class="legal-block">
+        <span class="eyebrow">Legal</span>
+        <h3>Terms &amp; Conditions</h3>
+        <div class="legal-note">Please review these terms governing your use of IVD for Windows and Android.</div>
+
+        <h4>1. Acceptance of terms</h4>
+        <p>By downloading, installing, or using IVD ("the Software"), you agree to be bound by these Terms &amp; Conditions. If you do not agree, please do not install or use the Software.</p>
+
+        <h4>2. License</h4>
+        <p>We grant you a limited, non-exclusive, non-transferable license to install and use the Software on devices running supported operating systems that you own or control.</p>
+
+        <h4>3. Acceptable use</h4>
+        <ul>
+          <li>Use the Software only to download content you own, have permission to save, or are otherwise legally entitled to download for personal use.</li>
+          <li>Do not use the Software to infringe on any third party's copyright or intellectual property rights.</li>
+          <li>Do not redistribute, resell, reverse-engineer, or repackage the Software.</li>
+        </ul>
+
+        <h4>4. Versions &amp; features</h4>
+        <p>IVD is offered in Free and Plus versions. Features, performance parameters, and batch queue capacities correspond to the respective version installed.</p>
+
+        <h4>5. Disclaimer of warranty</h4>
+        <p>The Software is provided "as is" without warranty of any kind. We do not guarantee uninterrupted or error-free operation.</p>
+
+        <h4>6. Limitation of liability</h4>
+        <p>To the maximum extent permitted by law, we are not liable for any indirect, incidental, or consequential damages arising from your use of the Software.</p>
+
+        <h4>7. Changes to these terms</h4>
+        <p>We may update these Terms from time to time. Continued use of the Software after changes take effect constitutes acceptance of the revised Terms.</p>
+      </div>
+
+      <!-- Right side decoration -->
+      <div class="legal-decor-right">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4M12 8h.01"></path></svg>
+        <div class="legal-dot-grid">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SECTION 4 — PRIVACY POLICY ============================ -->
+<section id="privacy" class="section-pad" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="legal-section-inner">
+      <!-- Left side decoration -->
+      <div class="legal-decor-left">
+        <div class="decor-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <div class="decor-line"></div>
+      </div>
+
+      <!-- Main Legal Content -->
+      <div class="legal-block">
+        <span class="eyebrow">Legal</span>
+        <h3>Privacy Policy</h3>
+        <div class="legal-note">Learn how we handle data and protect your privacy when using IVD.</div>
+
+        <h4>1. Information we collect</h4>
+        <p>IVD is designed with privacy first. We do not collect or track your personal browsing history, video URLs, or downloaded file contents.</p>
+
+        <h4>2. How we use data</h4>
+        <ul>
+          <li>To maintain, verify, and update the Software binary.</li>
+          <li>To deliver official releases and application stability improvements.</li>
+          <li>To respond to user inquiries submitted through our Contact page.</li>
+        </ul>
+
+        <h4>3. What we don't do</h4>
+        <p>We do not sell your data to third parties. We do not inspect, store, or log the media files or streaming links processed through the Software on your computer.</p>
+
+        <h4>4. Security</h4>
+        <p>All download packages and application updates are cryptographically signed to guarantee integrity and prevent tampering.</p>
+
+        <h4>5. Contact</h4>
+        <p>Questions about this Privacy Policy can be sent through our <a href="contact.html" style="color:var(--primary); font-weight:600;">Contact page</a>.</p>
+      </div>
+
+      <!-- Right side decoration -->
+      <div class="legal-decor-right">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        <div class="legal-dot-grid">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FOOTER
+====================================================================== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><img src="assets/images/Logo.png" alt="IVD logo"><span>IVD</span></div>
+      <p>IVD — a desktop app for downloading video and audio from your favorite platforms, up to 8K.</p>
+      <div class="social-row">
+        <a href="#" class="social-icon" aria-label="X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.6L4.5 22H1.4l8.1-9.2L1 2h7.1l4.9 6z" fill="currentColor"></path></svg></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a>
+        <a href="#" class="social-icon" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></a>
+        <a href="#" class="social-icon" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.5 2h3.2c.3 2 1.7 3.5 3.8 3.7v3.2c-1.4 0-2.7-.4-3.8-1.2v6.9c0 3.4-2.7 6-6 6s-6-2.6-6-6s2.7-6 6-6c.3 0 .6 0 .9.1v3.3a2.7 2.7 0 1 0 1.9 2.6V2z" fill="currentColor"></path></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <span class="col-title">Product</span>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-col">
+      <span class="col-title">Legal</span>
+      <a href="about.html#terms">Terms and Conditions</a>
+      <a href="about.html#privacy">Privacy Policy</a>
+    </div>
+    <div class="footer-col">
+      <span class="col-title">Get the App</span>
+      <a href="#" class="btn btn-primary btn-sm" data-goto-download>Download Now</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>&copy; 2026 IVD. All rights reserved.</span></div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
