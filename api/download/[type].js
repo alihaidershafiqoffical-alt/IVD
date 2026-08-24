@@ -8,7 +8,7 @@
 const { setCorsAndSecurityHeaders, checkRateLimit, sendJson } = require('../../utils/serverless');
 const { createEncryptedToken } = require('../../utils/crypto');
 
-const DOWNLOAD_FREE = process.env.DOWNLOAD_URL_FREE || 'https://cdn.your-domain.com/downloads/IVD-Setup-Win-x64.exe';
+const DOWNLOAD_FREE = process.env.DOWNLOAD_URL_FREE || 'https://u.pcloud.link/publink/show?code=XZNjd0JZ1rmOog05xFVXDD14WqjRThD7rYpy';
 const DOWNLOAD_PLUS = process.env.DOWNLOAD_URL_PREMIUM || 'https://cdn.your-domain.com/downloads/IVD-Plus-Setup-Win-x64.exe';
 const EXPIRATION_SEC = parseInt(process.env.DOWNLOAD_LINK_EXPIRATION_SECONDS || '300', 10);
 
